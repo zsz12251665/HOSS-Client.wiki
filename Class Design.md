@@ -1,31 +1,31 @@
 # CheckItem
 
-![CheckItem](class/CheckItem.svg)
+![CheckItem](svgs/CheckItem.svg)
 
 # CheckItem_EditDialog
 
-![CheckItem_EditDialog](class/CheckItem_EditDialog.svg)
+![CheckItem_EditDialog](svgs/CheckItem_EditDialog.svg)
 
 # Homework
 
-![Homework](class/Homework.svg)
+![Homework](svgs/Homework.svg)
 
 # NetworkAPI
 
-![NetworkAPI](class/NetworkAPI.svg)
+![NetworkAPI](svgs/NetworkAPI.svg)
 
 # NetworkAPI_ProgressDialog
 
-![NetworkAPI_ProgressDialog](class/NetworkAPI_ProgressDialog.svg)
+![NetworkAPI_ProgressDialog](svgs/NetworkAPI_ProgressDialog.svg)
 
 # Settings
 
-![Settings](class/Settings.svg)
+![Settings](svgs/Settings.svg)
 
 # Settings_EditDialog
 
-![Settings_EditDialog](class/Settings_EditDialog.svg)
+![Settings_EditDialog](svgs/Settings_EditDialog.svg)
 
 # Storage
 
-![Storage](class/Storage.svg)
+![Storage](svgs/Storage.svg)

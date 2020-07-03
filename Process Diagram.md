@@ -1,1 +1,1 @@
-![Process Diagram](process.svg)
+![Process Diagram](svgs/ProcessDiagram.svg)
