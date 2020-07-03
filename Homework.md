@@ -65,8 +65,7 @@ The show state is the selector of which items can be shown. The following state 
 | Homework::ShowState::REMOTE | 2     | Only remote items will be shown. |
 | Homework::ShowState::ALL    | 3     | All items will be shown.         |
 
-<!-- Storage link -->
-#### [Storage]() Homework::list
+#### [[Storage]] Homework::list
 
 The item list at local. Used to storage items in a local file.
 
@@ -74,20 +73,19 @@ The item list at local. Used to storage items in a local file.
 
 The current ShowState of the items. Used when new items are added.
 
-**See also** [addItem](#)(CheckItem *item).
+**See also** [addItem](#void-homeworkadditemcheckitem-item)(CheckItem *item).
 
 ### Member Function Documentation
 
 #### Homework::Homework([QWidget](https://doc.qt.io/qt-5/qwidget.html) *parent = nullptr)
 
-Construct a [Homework](#) with parent node `parent` and initialize settings, UI, local list and remote list.
+Construct a [Homework](#homework) with parent node `parent` and initialize settings, UI, local list and remote list.
 
 #### Homework::~Homework()
 
-Destroy the [Homework](#), deleting all its children.
+Destroy the [Homework](#homework), deleting all its children.
 
-<!-- CheckItem link -->
-#### void Homework::addItem([CheckItem]()* item)
+#### void Homework::addItem([[CheckItem]]* item)
 
 Add the item to [list](#storage-homeworklist) and initialize UI for it (add it into the layout and show it according to [currentState](#showstate-homeworkcurrentstate)).
 

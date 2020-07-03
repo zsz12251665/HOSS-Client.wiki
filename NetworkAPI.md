@@ -68,13 +68,11 @@ Send a request to fetch the remote homework list from `serverURL` with the infor
 
 Send a request to upload the homework file to `serverURL` with the information and file in `form`. Return the HTTP Status Code after the request is finished.
 
-<!-- Settings link -->
-#### [QPair](https://doc.qt.io/qt-5/qpair.html)<int, [QJsonArray](https://doc.qt.io/qt-5/qjsonarray.html)> NetworkAPI::fetchRemoteToDos(const [Settings]() &settings) `[static]`
+#### [QPair](https://doc.qt.io/qt-5/qpair.html)<int, [QJsonArray](https://doc.qt.io/qt-5/qjsonarray.html)> NetworkAPI::fetchRemoteToDos(const [[Settings]] &settings) `[static]`
 
 Fetch the remote homework with the information in `settings`. Return the HTTP Status Code and the list fetched after the request is finished.
 
-<!-- Settings link -->
-#### int NetworkAPI::uploadHomework(const [Settings]() &settings, const [QString](https://doc.qt.io/qt-5/qstring.html) directory) `[static]`
+#### int NetworkAPI::uploadHomework(const [[Settings]] &settings, const [QString](https://doc.qt.io/qt-5/qstring.html) directory) `[static]`
 
 Pop a dialog for the user to choose a file as the homework of `directory` and upload it to the server with the information provided in `settings`. Return the HTTP Status Code after the request is finished.
 
