@@ -1,4 +1,4 @@
-*Attention: The classes built-in in Qt on which the custom classes rely are ignored.*
+*Attention: Built-in classes in Qt on which the custom classes rely are ignored.*
 
 # [[CheckItem]]
 
