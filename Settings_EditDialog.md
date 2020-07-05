@@ -10,14 +10,15 @@
 
 ## Public Functions
 
-| Type      | Name                                                                                                                                                                                                                                                                                              |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|           | [Settings_EditDialog](#settings_editdialogsettings_editdialogconst-qstring-server-const-qstring-name-const-qstring-number-const-qstring-background-qwidget-parent--nullptr)(const QString server, const QString name, const QString number, const QString background,  QWidget *parent = nullptr) |
-|           | [~Settings_EditDialog](#settings_editdialogsettings_editdialog)()                                                                                                                                                                                                                                 |
-| `QString` | [getServer](#qstring-settings_editdialoggetserver-const)() const                                                                                                                                                                                                                                  |
-| `QString` | [getName](#qstring-settings_editdialoggetname-const)() const                                                                                                                                                                                                                                      |
-| `QString` | [getNumber](#qstring-settings_editdialoggetnumber-const)() const                                                                                                                                                                                                                                  |
-| `QString` | [getBackground](#qstring-settings_editdialoggetbackground-const)() const                                                                                                                                                                                                                          |
+| Type      | Name                                                                                                                                                                                                                                                                                                                                            |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|           | [Settings_EditDialog](#settings_editdialogsettings_editdialogconst-qstring-server-const-qstring-name-const-qstring-number-const-qstring-background-const-qstring-language-qwidget-parent--nullptr)(const QString server, const QString name, const QString number, const QString background, const QString language, QWidget *parent = nullptr) |
+|           | [~Settings_EditDialog](#settings_editdialogsettings_editdialog)()                                                                                                                                                                                                                                                                               |
+| `QString` | [getServer](#qstring-settings_editdialoggetserver-const)() const                                                                                                                                                                                                                                                                                |
+| `QString` | [getName](#qstring-settings_editdialoggetname-const)() const                                                                                                                                                                                                                                                                                    |
+| `QString` | [getNumber](#qstring-settings_editdialoggetnumber-const)() const                                                                                                                                                                                                                                                                                |
+| `QString` | [getBackground](#qstring-settings_editdialoggetbackground-const)() const                                                                                                                                                                                                                                                                        |
+| `QString` | [getLanguage](#qstring-settings_editdialoggetlanguage-const)() const                                                                                                                                                                                                                                                                            |
 
 
 ## Private Slots
@@ -28,7 +29,7 @@
 
 ## Detailed Description
 
-Settings_EditDialog is a dialog where you can edit the URL of remote server, student name, student number and background preference. It mainly implements the functions in the edit dialog.
+Settings_EditDialog is a dialog where you can edit the URL of remote server, student name, student number, background preference and preferred language. It mainly implements the functions in the edit dialog.
 
 ### Member Type Documentation
 
@@ -38,9 +39,9 @@ The UI pointer of the Settings_EditDialog, with the same structure as the tree s
 
 ### Member Function Documentation
 
-#### Settings_EditDialog::Settings_EditDialog(const [QString](https://doc.qt.io/qt-5/qstring.html) server, const [QString](https://doc.qt.io/qt-5/qstring.html) name, const [QString](https://doc.qt.io/qt-5/qstring.html) number, const [QString](https://doc.qt.io/qt-5/qstring.html) background, [QWidget](https://doc.qt.io/qt-5/qwidget.html) *parent = nullptr)
+#### Settings_EditDialog::Settings_EditDialog(const [QString](https://doc.qt.io/qt-5/qstring.html) server, const [QString](https://doc.qt.io/qt-5/qstring.html) name, const [QString](https://doc.qt.io/qt-5/qstring.html) number, const [QString](https://doc.qt.io/qt-5/qstring.html) background, const [QString](https://doc.qt.io/qt-5/qstring.html) language, [QWidget](https://doc.qt.io/qt-5/qwidget.html) *parent = nullptr)
 
-Construct a [Settings_EditDialog](#settings_editdialog) with the URL of remote server `server`, student name `name`, student number `number` and background preference `background` and parent node `parent` and initialize UI (especially the value labels).
+Construct a [Settings_EditDialog](#settings_editdialog) with the URL of remote server `server`, student name `name`, student number `number`, background preference `background`, preferred language `language` and parent node `parent` and initialize UI (especially the value labels).
 
 #### Settings_EditDialog::~Settings_EditDialog()
 
@@ -65,3 +66,9 @@ Return the value of the student number.
 #### [QString](https://doc.qt.io/qt-5/qstring.html) Settings_EditDialog::getBackground() const
 
 Return the value of the background preference.
+
+#### [QString](https://doc.qt.io/qt-5/qstring.html) Settings_EditDialog::getLanguage() const
+
+Return the value of the preferred language.
+
+**Attention**: Only English (`ENG`) and Chinese Simplified (`CHS`) is supported now.

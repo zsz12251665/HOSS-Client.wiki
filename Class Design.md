@@ -1,3 +1,5 @@
+*Attention: The classes built-in in Qt on which the custom classes rely are ignored.*
+
 # [[CheckItem]]
 
 ![CheckItem](svgs/CheckItem.svg)

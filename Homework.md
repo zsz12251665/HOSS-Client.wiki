@@ -34,6 +34,7 @@
 
 | Type   | Name                                                                            |
 | ------ | ------------------------------------------------------------------------------- |
+| `void` | [changeEvent](#void-homeworkchangeeventqevent-e-slot)(QEvent *e) override       |
 | `void` | [on_button_add_clicked](#void-homeworkon_button_add_clicked-slot)()             |
 | `void` | [on_button_help_clicked](#void-homeworkon_button_help_clicked-slot)()           |
 | `void` | [on_button_new_clicked](#void-homeworkon_button_new_clicked-slot)()             |
@@ -92,6 +93,10 @@ Add the item to [list](#storage-homeworklist) and initialize UI for it (add it i
 #### void Homework::showItems(const [ShowState](#enum-homeworkshowstate) newState)
 
 Switch the current show state to `newState` and refresh the visibility of all items.
+
+#### void Homework::changeEvent([QEvent](https://doc.qt.io/qt-5/qevent.html) *e) `[slot]`
+
+The slot function emitted when the translation is changed. The text in the UI will be retranslated.
 
 #### void Homework::on_button_add_clicked() `[slot]`
 
